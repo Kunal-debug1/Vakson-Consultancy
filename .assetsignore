@@ -1,0 +1,5 @@
+# Only the website and its response headers belong in the Workers upload.
+/*
+!/*.html
+!/assets/
+!/_headers
